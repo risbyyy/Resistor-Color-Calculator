@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Resistor Color Calculator"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#212121"
+            android:gravity="center"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Resistor Preview -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <View
+                android:layout_width="50dp"
+                android:layout_height="8dp"
+                android:background="#888888"/>
+
+            <LinearLayout
+                android:layout_width="180dp"
+                android:layout_height="70dp"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:background="#D6B77C">
+
+                <View
+                    android:id="@+id/band1"
+                    android:layout_width="20dp"
+                    android:layout_height="70dp"
+                    android:background="#795548"/>
+
+                <View
+                    android:id="@+id/band2"
+                    android:layout_width="20dp"
+                    android:layout_height="70dp"
+                    android:background="#000000"
+                    android:layout_marginStart="15dp"/>
+
+                <View
+                    android:id="@+id/band3"
+                    android:layout_width="20dp"
+                    android:layout_height="70dp"
+                    android:background="#F44336"
+                    android:layout_marginStart="15dp"/>
+
+                <View
+                    android:id="@+id/band4"
+                    android:layout_width="20dp"
+                    android:layout_height="70dp"
+                    android:background="#FFD700"
+                    android:layout_marginStart="15dp"/>
+
+            </LinearLayout>
+
+            <View
+                android:layout_width="50dp"
+                android:layout_height="8dp"
+                android:background="#888888"/>
+
+        </LinearLayout>
+
+        <!-- Band 1 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Band 1"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginTop="20dp"/>
+
+        <Spinner
+            android:id="@+id/band1Spinner"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"/>
+
+        <!-- Band 2 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Band 2"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginTop="12dp"/>
+
+        <Spinner
+            android:id="@+id/band2Spinner"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"/>
+
+        <!-- Multiplier -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Multiplier"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginTop="12dp"/>
+
+        <Spinner
+            android:id="@+id/band3Spinner"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"/>
+
+        <!-- Tolerance -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tolerance"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginTop="12dp"/>
+
+        <Spinner
+            android:id="@+id/band4Spinner"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"/>
+
+        <!-- Calculate -->
+        <Button
+            android:id="@+id/calculateButton"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="CALCULATE"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp"/>
+
+        <!-- Result -->
+        <TextView
+            android:id="@+id/resultText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Resistance: 1 kΩ\nTolerance: ±5%"
+            android:textColor="#212121"
+            android:gravity="center"
+            android:background="#FFFFFF"
+            android:padding="20dp"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
